@@ -30,3 +30,10 @@ default branch, so it has to be true there.
 - On "go", read `BACKLOG.md` and continue with the first item under Now that you can do:
   not the owner's, and not one still waiting for its date. Tell the owner which of theirs
   are waiting.
+
+## Decisions
+
+- Releases are up to the agent (owner, 22 Dec 2026): when a change is worth shipping, bump the
+  version in `Cargo.toml` and `Cargo.lock` and date its section in `CHANGELOG.md`, in a pull
+  request of its own. Merging it tags the commit and publishes to crates.io
+  (`.github/workflows/release.yml`). A version can be yanked, but not taken back.
