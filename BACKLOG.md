@@ -2,8 +2,6 @@
 
 ## Now
 
-1. Owner: [Who releases folktime, and when?](backlog/releases.md)
-
 ## Later
 
 - [Test every minimum unit in every style](backlog/min-unit-tests.md): no test sets a floor
@@ -21,4 +19,5 @@
 
 ## Done
 
+- Merging a version bump releases it, and when to is up to the agent, as in auburn.
 - A review of folktime: five findings, four under Later and one for the owner under Now.
