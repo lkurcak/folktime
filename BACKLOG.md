@@ -4,6 +4,14 @@
 
 ## Later
 
+- [Honor the width in `{:>8}`](backlog/width.md): `Display` drops width, fill and alignment
+  without a word, so lining up a column takes a `to_string()`, which allocates.
+- Test `Mini` at each unit's edges, as `tests/compact.rs` does: moving any of its boundaries from
+  a minute up by a second, or mislabeling `d`, `y`, `ky` or `My`, passes the suite. `Compact`
+  lacks only the last second before `1.00ky`.
+- Light: `exclude` `/.github`, `/BACKLOG.md`, `/backlog` and `/CLAUDE.md` in `Cargo.toml` before
+  the next release, which would be the first to put the backlog and the notes for agents on
+  crates.io. split-paragraphs has the same item, so this could be a forge check.
 - [Test every minimum unit in every style](backlog/min-unit-tests.md): no test sets a floor
   above `Minute`, and 71 of 92 one-unit shifts of the floors' guards pass the suite.
 - [One unit ladder, not four](backlog/unit-ladder.md): each style copies the same 13-step
@@ -19,5 +27,6 @@
 
 ## Done
 
+- A second review of folktime: three findings, all under Later.
 - Merging a version bump releases it, and when to is up to the agent, as in auburn.
 - A review of folktime: five findings, four under Later and one for the owner under Now.
