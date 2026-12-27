@@ -4,6 +4,12 @@
 
 ## Later
 
+- [Test every style and minimum unit against the exact value](backlog/exact-test.md): one test,
+  tried and ready to add, catches all 229 ways the review broke `src/`, where today's tests miss
+  100. It covers the two test items below, and goes before the unit ladder.
+- Light: set `no-std: true` in `.github/workflows/ci.yml`, as split-paragraphs does. Nothing
+  builds folktime without std today: an `extern crate std` in `src/lib.rs` passes CI's tests and
+  clippy. A `#![no_std]` crate whose CI doesn't set it could be a forge check.
 - [Honor the width in `{:>8}`](backlog/width.md): `Display` drops width, fill and alignment
   without a word, so lining up a column takes a `to_string()`, which allocates.
 - Test `Mini` at each unit's edges, as `tests/compact.rs` does: moving any of its boundaries from
@@ -27,6 +33,7 @@
 
 ## Done
 
+- A third review of folktime: two findings, both under Later.
 - A second review of folktime: three findings, all under Later.
 - Merging a version bump releases it, and when to is up to the agent, as in auburn.
 - A review of folktime: five findings, four under Later and one for the owner under Now.
